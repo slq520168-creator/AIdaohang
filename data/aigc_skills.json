@@ -1,0 +1,102 @@
+[
+  {
+    "name": "即梦 Skills",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/full-aigc-skills/dreamina-skills",
+    "guide": "https://github.com/full-aigc-skills/dreamina-skills",
+    "desc": "即梦文生图/图生图/文生视频/图生视频全套 Agent Skills，支持 CLI + Prompt",
+    "how": "npx skills add full-aigc-skills/dreamina-skills -g",
+    "free": true
+  },
+  {
+    "name": "可灵 Skills",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/full-aigc-skills/kling-skills",
+    "guide": "https://github.com/full-aigc-skills/kling-skills",
+    "desc": "可灵视频提示词工程 + 视频生成 Agent Skills",
+    "how": "npx skills add full-aigc-skills/kling-skills -g",
+    "free": true
+  },
+  {
+    "name": "Seedance 导演 Skill",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/liyue-aigc/seedance-2-5-video-director",
+    "guide": "https://github.com/liyue-aigc/seedance-2-5-video-director",
+    "desc": "Seedance 2.5 视频导演：提示词、脚本、分镜、人物锁定、续写",
+    "how": "npx skills add liyue-aigc/seedance-2-5-video-director -g",
+    "free": true
+  },
+  {
+    "name": "TikTok 视频 Skill",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/Fangyuan025/tiktok-video-skill",
+    "guide": "https://github.com/Fangyuan025/tiktok-video-skill",
+    "desc": "一键生成 TikTok/抖音短视频：脚本、素材、TTS、字幕、BGM",
+    "how": "npx skills add Fangyuan025/tiktok-video-skill -g",
+    "free": true
+  },
+  {
+    "name": "UGC 视频 Skill",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/Jarad-z/ugc-video-skill",
+    "guide": "https://github.com/Jarad-z/ugc-video-skill",
+    "desc": "写真实感 UGC 短视频提示词并调用 Seedance/Kling/Veo/Sora API",
+    "how": "npx skills add Jarad-z/ugc-video-skill -g",
+    "free": true
+  },
+  {
+    "name": "视频规划 Skill",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/agentara/skills",
+    "guide": "https://github.com/agentara/skills/blob/main/skills/aigc/video-plan/SKILL.md",
+    "desc": "短视频/vlog/旅行片分镜规划，拆成 4-15 秒场景",
+    "how": "npx skills add agentara/skills --skill video-plan -g",
+    "free": true
+  },
+  {
+    "name": "可灵提示词 Skill",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/kevingao-ai/kling-ai-guide",
+    "guide": "https://github.com/kevingao-ai/kling-ai-guide",
+    "desc": "可灵 3.0/Omni 完整提示词规范、分镜、音画同步指南",
+    "how": "npx skills add kevingao-ai/kling-ai-guide -g",
+    "free": true
+  },
+  {
+    "name": "AI 电影导演 Skills",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/smixs/visual-skills",
+    "guide": "https://github.com/smixs/visual-skills",
+    "desc": "电影级提示词：Seedance/Kling/Veo 运镜、分镜、戏剧结构",
+    "how": "npx skills add smixs/visual-skills -g",
+    "free": true
+  },
+  {
+    "name": "Remotion 视频 Skill",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/remotion-dev/skills",
+    "guide": "https://github.com/remotion-dev/skills",
+    "desc": "用 React 代码生成动态视频/动画",
+    "how": "npx skills add remotion-dev/skills -g",
+    "free": true
+  },
+  {
+    "name": "HeyGen Hyperframes",
+    "cat": "视频",
+    "pack": "视频",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "guide": "https://github.com/heygen-com/hyperframes",
+    "desc": "HeyGen 数字人视频代码编排 Skill",
+    "how": "npx skills add heygen-com/hyperframes -g",
+    "free": true
+  }
+]
