@@ -1,0 +1,7 @@
+[
+  {"name":"码上达","cat":"接单","url":"https://www.jobrw.com/","guide":"https://www.jobrw.com/","desc":"远程轻量技术接单，门槛低，派单友好","how":"注册后按技术栈匹配项目","free":true,"desc_en":"Tool · jobrw.com"},
+  {"name":"程序员客栈接单","cat":"接单","url":"https://www.proginn.com/","guide":"https://www.proginn.com/","desc":"中高端程序员接单，资金托管，信用体系","how":"入驻认证后派单或主动申请","free":true,"desc_en":"Tool · proginn.com"},
+  {"name":"一品威客接单","cat":"接单","url":"https://www.epwk.com/","guide":"https://www.epwk.com/","desc":"综合威客平台，设计开发小程序多","how":"注册投标接单，担保交易","free":true,"desc_en":"Tool · epwk.com"},
+  {"name":"猿急送接单","cat":"接单","url":"https://www.yuanjisong.com/","guide":"https://www.yuanjisong.com/","desc":"程序员兼职急单，人工派单，低抽成","how":"入驻后平台匹配急单","free":true,"desc_en":"Tool · yuanjisong.com"},
+  {"name":"开源众包","cat":"接单","url":"https://www.oschina.net/","guide":"https://www.oschina.net/","desc":"开源技术众包项目，适合有作品开发者","how":"查看项目列表投标","free":true,"desc_en":"Tool · oschina"}
+]
