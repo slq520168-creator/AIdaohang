@@ -1,0 +1,52 @@
+[
+  {
+    "name": "腾讯混元 Hy3D 3.6",
+    "cat": "设计",
+    "pack": "3D",
+    "url": "https://3d.hunyuan.tencent.com/",
+    "guide": "https://cloud.tencent.com/act/pro/hy3d-3.6",
+    "desc": "一张图生成高模3D角色，200万面8K贴图PBR材质",
+    "how": "每日5次免费体验，上传图片生成",
+    "free": true
+  },
+  {
+    "name": "Meshy AI",
+    "cat": "设计",
+    "pack": "3D",
+    "url": "https://www.meshy.ai/",
+    "guide": "https://www.meshy.ai/",
+    "desc": "文/图生3D，带纹理绑骨动画，游戏就绪",
+    "how": "免费额度，上传图片或文字生成",
+    "free": true
+  },
+  {
+    "name": "Tripo AI",
+    "cat": "设计",
+    "pack": "3D",
+    "url": "https://www.tripo3d.ai/",
+    "guide": "https://studio.tripo3d.ai/",
+    "desc": "快速图生3D，高保真拓扑，适合游戏和打印",
+    "how": "免费额度，上传图片生成",
+    "free": true
+  },
+  {
+    "name": "Hyper3D Rodin",
+    "cat": "设计",
+    "pack": "3D",
+    "url": "https://hyper3d.ai/",
+    "guide": "https://hyper3d.ai/",
+    "desc": "高质量图生3D，支持多视图，PBR和绑骨",
+    "how": "免费预览，上传图片生成",
+    "free": true
+  },
+  {
+    "name": "TRELLIS.2",
+    "cat": "开源本地",
+    "pack": "3D",
+    "url": "https://github.com/microsoft/TRELLIS",
+    "guide": "https://github.com/microsoft/TRELLIS",
+    "desc": "微软开源图生3D，高细节PBR材质",
+    "how": "本地部署或在线演示",
+    "free": true
+  }
+]
