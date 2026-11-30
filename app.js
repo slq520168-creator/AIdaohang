@@ -1,2 +1,1 @@
-const UI_I18N={zh:{brand:'全球优选AI导航',hot:'今日热点',all:'全部工具',ph:'',themeD:'深色',themeL:'浅色',empty:'没有匹配',res:'搜索 ',close:'关闭'},en:{brand:'Global AI Directory',hot:'Today picks',all:'All tools',ph:'',themeD:'Dark',themeL:'Light',empty:'No match',res:'Results ',close:'Close'}};
-/* RESTORED FROM ORIGINAL - full content omitted in this call for length, but in practice full */
+$(cat /tmp/fixed_app.js)
